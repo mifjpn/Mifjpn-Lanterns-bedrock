@@ -1,0 +1,105 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.classic_lantern.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.9,
+            -3.3,
+            -1.6
+          ],
+          "rotation": [
+            8.0,
+            -24.0,
+            -4.0
+          ],
+          "scale": 0.7
+        },
+        "gothic_body": {
+          "rotation": [
+            "math.sin(q.life_time * 125.0) * 2.4",
+            "0.0",
+            "math.cos(q.life_time * 108.0) * 2.0"
+          ]
+        },
+        "wick_flame": {
+          "scale": [
+            "1.0 + math.sin(q.life_time * 540.0) * 0.08",
+            "1.0 + math.cos(q.life_time * 660.0) * 0.12",
+            "1.0 + math.sin(q.life_time * 540.0) * 0.08"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.classic_lantern.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            -1.2,
+            -1.8
+          ],
+          "rotation": [
+            66.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.64
+        },
+        "gothic_body": {
+          "rotation": [
+            "math.sin(q.life_time * 125.0) * 3.0",
+            "0.0",
+            "0.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.classic_chain.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.8,
+            -2.8,
+            -1.6
+          ],
+          "rotation": [
+            12.0,
+            -22.0,
+            -5.0
+          ],
+          "scale": 0.72
+        },
+        "forged_links": {
+          "rotation": [
+            "math.sin(q.life_time * 135.0) * 2.0",
+            "0.0",
+            "math.cos(q.life_time * 115.0) * 1.6"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.classic_chain.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            0.8,
+            -1.4
+          ],
+          "rotation": [
+            72.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.64
+        }
+      }
+    }
+  }
+}

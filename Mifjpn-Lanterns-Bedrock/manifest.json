@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Classic Gothic 3D Lanterns & Flipbook PBR (Bedrock)",
+    "description": "8-Frame Animated Flipbook Lanterns, Brass-Trim Gothic 3D Handheld Lanterns & Forged Iron Chains 128x PBR for Bedrock 26.0+",
+    "uuid": "24799b9f-7f23-51fa-9f7a-871edbe489b6",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "032af408-59fb-5f87-8ed7-9f8085c8eef9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "classic3d_lantern",
+    "metalness_emissive_roughness": "classic3d_lantern_mer",
+    "normal": "classic3d_lantern_normal"
+  }
+}

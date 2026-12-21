@@ -1,0 +1,14 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/lantern",
+    "atlas_tile": "lantern",
+    "ticks_per_frame": 3,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_lantern",
+    "atlas_tile": "soul_lantern",
+    "ticks_per_frame": 3,
+    "blend_frames": true
+  }
+]

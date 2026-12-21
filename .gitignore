@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
