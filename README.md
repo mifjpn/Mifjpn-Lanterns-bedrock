@@ -8,8 +8,6 @@
 
 Procedural **8-Frame Animated Flipbook Gothic Lantern Blocks, Stepped-Spire Brass-Trim 3D Handheld Lanterns & Forged Iron Chains 128x128 PBR (`Mifjpn-Lanterns-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**設置したランタン・魂のランタンのガラス窓内の炎が 8フレーム補間で滑らかに揺らめく統合版ネイティブ Flipbook ブロック PBR（128×1024）** と、二段尖塔フード・真鍮トリム・十字格子バーを備えたクラシック・ゴシック様式の 3D Attachable（ランタン2種＋鍛鉄チェーン）を `NumPy` + `Pillow` から自動合成する軽量パック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
